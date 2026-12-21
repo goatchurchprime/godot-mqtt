@@ -1,7 +1,7 @@
 # Godot MQTT client
 
 This folder is the installable addon. Copy `addons/mqtt` into a Godot 4
-project, then instantiate `mqtt.tscn` or preload `mqtt.gd`.
+project, then create a new node of class "MQTTClient"
 
 The client implements the small MQTT 3.1.1 subset used by the included demos:
 
