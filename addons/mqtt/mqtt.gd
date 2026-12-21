@@ -1,3 +1,4 @@
+class_name MQTTClient
 extends Node
 
 # MQTT client implementation in GDScript
